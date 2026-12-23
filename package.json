@@ -1,0 +1,9 @@
+{
+  "name": "workspace-dashboards-demo",
+  "private": true,
+  "scripts": {
+    "dev:pecta": "pnpm --filter @dashboards/pecta dev",
+    "dev:pef": "pnpm --filter @dashboards/pef dev",
+    "dev:newslab": "pnpm --filter @dashboards/newslab dev"
+  }
+}

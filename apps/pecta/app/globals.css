@@ -1,0 +1,24 @@
+@import "@dashboards/ui/styles/globals.css";
+
+:root {
+  --ink: #FFFFFF;
+  --ink-2: #F8F9FA;
+  --ink-3: #F1F3F4;
+  --line: #DADCE0;
+  --paper: #202124;
+  --paper-2: #3C4043;
+  --amber: #4285F4;
+  --amber-2: #1A73E8;
+  --teal: #34A853;
+  --rose: #EA4335;
+  --violet: #FBBC05;
+  --green: #137333;
+  --muted: #5F6368;
+  --soft: #80868B;
+}
+
+html, body {
+  background: #FFFFFF !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
